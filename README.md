@@ -1,4 +1,4 @@
-# ✅ Todo App - Week 4 Project
+# ✅ Todo App 
 
 A simple, responsive Todo List application built with **vanilla JavaScript** and **Tailwind CSS**.
 
